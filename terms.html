@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="중고경매 이용약관">
+
+<meta name="keywords" content="중고경매, 이용약관, 중고거래, 경매">
+
+<meta name="theme-color" content="#1976D2">
+
+<meta name="robots" content="index,follow">
+
+<meta name="author" content="이오에이씨">
+
+<title>
+
+이용약관 | 중고경매
+
+</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#F5F7FA;
+
+color:#222;
+
+font-family:
+Pretendard,
+"Noto Sans KR",
+sans-serif;
+
+line-height:1.8;
+
+-webkit-font-smoothing:antialiased;
+
+}
+
+a{
+
+color:inherit;
+
+text-decoration:none;
+
+}
+
+img{
+
+max-width:100%;
+
+display:block;
+
+}
+
+header{
+
+position:sticky;
+
+top:0;
+
+z-index:999;
+
+background:#1976D2;
+
+color:#FFFFFF;
+
+box-shadow:
+0 3px 15px
+rgba(0,0,0,.15);
+
+}
+
+.header-inner{
+
+max-width:1100px;
+
+margin:auto;
+
+padding:22px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:700;
+
+letter-spacing:-0.5px;
+
+}
+
+.logo small{
+
+display:block;
+
+font-size:14px;
+
+font-weight:400;
+
+opacity:.9;
+
+margin-top:5px;
+
+}
+
+.container{
+
+max-width:1100px;
+
+margin:auto;
+
+padding:40px 20px 80px;
+
+}
+
+.page-title{
+
+background:#FFFFFF;
+
+border-radius:20px;
+
+padding:40px;
+
+box-shadow:
+0 10px 30px
+rgba(0,0,0,.08);
+
+margin-bottom:30px;
+
+}
+
+.page-title h1{
+
+font-size:36px;
+
+color:#1976D2;
+
+margin-bottom:12px;
+
+}
+
+.page-title p{
+
+color:#666;
+
+font-size:16px;
+
+}
+
+.update{
+
+margin-top:18px;
+
+font-size:14px;
+
+color:#888;
+
+font-weight:600;
+
+}
+.card{
+
+background:#FFFFFF;
+
+border-radius:20px;
+
+padding:35px;
+
+box-shadow:
+0 10px 30px
+rgba(0,0,0,.08);
+
+margin-bottom:30px;
+
+}
+
+.card h2{
+
+font-size:28px;
+
+color:#1976D2;
+
+margin-bottom:24px;
+
+}
+
+.toc{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:16px;
+
+}
+
+.toc a{
+
+display:block;
+
+padding:18px;
+
+border-radius:14px;
+
+background:#F4F8FF;
+
+color:#1976D2;
+
+font-weight:700;
+
+transition:
+background .2s,
+color .2s,
+transform .2s;
+
+}
+
+.toc a:hover{
+
+background:#1976D2;
+
+color:#FFFFFF;
+
+transform:translateY(-3px);
+
+}
+
+section{
+
+margin-bottom:55px;
+
+scroll-margin-top:100px;
+
+}
+
+section h3{
+
+font-size:28px;
+
+color:#1976D2;
+
+margin-bottom:20px;
+
+}
+
+section p{
+
+margin-bottom:16px;
+
+font-size:16px;
+
+}
+
+section ul{
+
+padding-left:22px;
+
+margin-top:12px;
+
+}
+
+section li{
+
+margin-bottom:10px;
+
+}
+
+.notice{
+
+margin-top:24px;
+
+padding:20px;
+
+border-left:6px solid #FFC107;
+
+background:#FFF8E8;
+
+border-radius:12px;
+
+}
+
+.notice strong{
+
+color:#A36B00;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+}
+
+table th{
+
+background:#1976D2;
+
+color:#FFFFFF;
+
+padding:14px;
+
+text-align:left;
+
+}
+
+table td{
+
+padding:14px;
+
+border:1px solid #E5E5E5;
+
+}
+
+footer{
+
+margin-top:70px;
+
+background:#1976D2;
+
+color:#FFFFFF;
+
+padding:45px 20px;
+
+}
+
+.footer-inner{
+
+max-width:1100px;
+
+margin:auto;
+
+}
+
+.footer-inner h3{
+
+font-size:24px;
+
+margin-bottom:16px;
+
+}
+
+.footer-inner p{
+
+margin-bottom:8px;
+
+opacity:.95;
+
+}
+
+.footer-inner hr{
+
+margin:22px 0;
+
+border:none;
+
+border-top:1px solid
+rgba(255,255,255,.25);
+
+}
+
+.top-btn{
+
+position:fixed;
+
+right:24px;
+
+bottom:24px;
+
+width:58px;
+
+height:58px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:50%;
+
+background:#1976D2;
+
+color:#FFFFFF;
+
+font-size:24px;
+
+font-weight:bold;
+
+box-shadow:
+0 10px 25px
+rgba(0,0,0,.25);
+
+transition:
+transform .2s,
+background .2s;
+
+}
+
+.top-btn:hover{
+
+transform:translateY(-4px);
+
+background:#1565C0;
+
+}
+
+@media (max-width:768px){
+
+.header-inner{
+
+padding:18px;
+
+}
+
+.logo{
+
+font-size:24px;
+
+}
+
+.logo small{
+
+font-size:13px;
+
+}
+
+.container{
+
+padding:25px 15px 70px;
+
+}
+
+.page-title{
+
+padding:28px;
+
+}
+
+.page-title h1{
+
+font-size:30px;
+
+}
+
+.card{
+
+padding:24px;
+
+}
+
+.card h2{
+
+font-size:24px;
+
+}
+
+section h3{
+
+font-size:24px;
+
+}
+
+.toc{
+
+grid-template-columns:1fr;
+
+}
+
+.footer-inner{
+
+text-align:center;
+
+}
+
+.top-btn{
+
+width:52px;
+
+height:52px;
+
+font-size:22px;
+
+right:18px;
+
+bottom:18px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="header-inner">
+
+<div class="logo">
+
+중고경매
+
+<small>
+
+전국 중고 물품 경매
+
+</small>
+
+</div>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="page-title">
+
+<h1>
+
+이용약관
+
+</h1>
+
+<p>
+
+본 이용약관은 이오에이씨(이하 "운영자")가 제공하는
+<strong>중고경매 - 전국 중고 물품 경매</strong> 서비스의 이용과 관련하여
+회원과 운영자의 권리, 의무 및 책임사항을 규정함을 목적으로 합니다.
+
+</p>
+
+<div class="update">
+
+최종 업데이트 : 2026.07.08
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+목차
+
+</h2>
+
+<div class="toc">
+
+<a href="#section1">제1조 목적</a>
+
+<a href="#section2">제2조 용어의 정의</a>
+
+<a href="#section3">제3조 약관의 효력 및 변경</a>
+
+<a href="#section4">제4조 회원가입</a>
+
+<a href="#section5">제5조 회원의 의무</a>
+
+<a href="#section6">제6조 서비스 이용</a>
+
+<a href="#section7">제7조 경매 및 거래</a>
+
+<a href="#section8">제8조 금지행위</a>
+
+<a href="#section9">제9조 제재조치</a>
+
+<a href="#section10">제10조 회원탈퇴</a>
+
+<a href="#section11">제11조 면책사항</a>
+
+<a href="#section12">제12조 문의 및 시행일</a>
+
+</div>
+
+</div>
+<section id="section1">
+
+<h3>
+
+제1조 (목적)
+
+</h3>
+
+<p>
+
+본 약관은 이오에이씨(이하 "운영자")가 제공하는
+<strong>중고경매 - 전국 중고 물품 경매</strong>
+서비스(이하 "서비스")의 이용과 관련하여
+운영자와 회원 간의 권리, 의무 및 책임사항,
+서비스 이용조건 및 절차를 규정함을 목적으로 합니다.
+
+</p>
+
+<p>
+
+회원은 회원가입 시 본 이용약관,
+개인정보처리방침,
+운영정책에 동의한 후 서비스를 이용하여야 합니다.
+
+</p>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+회원이 서비스를 이용하는 경우 본 약관의 내용을 충분히 이해하고 동의한 것으로 봅니다.
+
+</div>
+
+</section>
+
+<section id="section2">
+
+<h3>
+
+제2조 (용어의 정의)
+
+</h3>
+
+<p>
+
+본 약관에서 사용하는 용어의 정의는 다음과 같습니다.
+
+</p>
+
+<ul>
+
+<li><strong>서비스</strong> : 운영자가 제공하는 중고경매 플랫폼</li>
+
+<li><strong>회원</strong> : 본 약관에 동의하고 회원가입을 완료한 이용자</li>
+
+<li><strong>판매자</strong> : 상품을 등록하여 판매하는 회원</li>
+
+<li><strong>입찰자</strong> : 경매에 참여하여 입찰하는 회원</li>
+
+<li><strong>낙찰자</strong> : 경매 종료 시 최고 입찰자로 선정된 회원</li>
+
+<li><strong>즉시구매</strong> : 판매자가 설정한 금액으로 즉시 거래가 성립되는 방식</li>
+
+<li><strong>거래완료</strong> : 판매자와 구매자가 거래를 정상적으로 종료한 상태</li>
+
+<li><strong>운영정책</strong> : 공정하고 안전한 서비스 운영을 위하여 운영자가 별도로 정한 정책</li>
+
+</ul>
+
+<p>
+
+본 약관에서 정의하지 않은 용어는 관계 법령 및 일반적인 상관례에 따릅니다.
+
+</p>
+
+</section>
+
+<section id="section3">
+
+<h3>
+
+제3조 (약관의 효력 및 변경)
+
+</h3>
+
+<p>
+
+본 약관은 서비스 화면에 게시하거나 회원가입 과정에서 회원에게 제공함으로써 효력이 발생합니다.
+
+</p>
+
+<p>
+
+운영자는 관계 법령의 변경 또는 서비스 운영상 필요한 경우 본 약관을 변경할 수 있습니다.
+
+</p>
+
+<p>
+
+중요한 변경사항이 있는 경우에는 시행 전에 서비스 내 공지사항 또는 적절한 방법으로 안내합니다.
+
+</p>
+
+<p>
+
+회원이 변경된 약관 시행 이후에도 계속 서비스를 이용하는 경우에는 변경된 약관에 동의한 것으로 볼 수 있습니다.
+
+</p>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+회원은 변경된 약관에 동의하지 않는 경우 언제든지 회원탈퇴를 신청할 수 있습니다.
+
+</div>
+
+</section>
+
+<section id="section4">
+
+<h3>
+
+제4조 (회원가입)
+
+</h3>
+
+<p>
+
+회원가입은 이용자가 본 약관,
+개인정보처리방침 및 운영정책에 동의하고,
+운영자가 정한 가입 절차를 완료함으로써 이루어집니다.
+
+</p>
+
+<p>
+
+회원은 정확하고 최신의 정보를 제공하여야 하며,
+허위 정보 또는 타인의 정보를 이용하여 가입하여서는 안 됩니다.
+
+</p>
+
+<ul>
+
+<li>휴대전화 SMS 본인인증을 완료하여야 합니다.</li>
+
+<li>아이디 및 닉네임은 중복될 수 없습니다.</li>
+
+<li>타인의 개인정보를 도용한 가입은 금지됩니다.</li>
+
+<li>운영정책을 위반할 목적으로 회원가입하여서는 안 됩니다.</li>
+
+<li>다중 계정 생성 또는 제재 회피 목적의 가입은 제한될 수 있습니다.</li>
+
+</ul>
+
+<p>
+
+회원탈퇴 후 동일한 휴대전화번호를 이용한 재가입은 운영정책에 따라 일정 기간 제한될 수 있습니다.
+
+현재 서비스는 탈퇴 후 <strong>30일 동안</strong> 동일한 휴대전화번호를 이용한 재가입을 제한합니다.
+
+</p>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+운영자는 허위 가입,
+부정 가입,
+다중 계정 생성,
+제재 회피 목적의 가입이 확인되는 경우 회원가입을 거부하거나 사후 이용을 제한할 수 있습니다.
+
+</div>
+
+</section>
+<section id="section5">
+
+<h3>
+
+제5조 (회원의 의무)
+
+</h3>
+
+<p>
+
+회원은 관계 법령, 본 약관, 개인정보처리방침 및 운영정책을 준수하여야 하며, 서비스의 정상적인 운영을 방해하는 행위를 하여서는 안 됩니다.
+
+</p>
+
+<ul>
+
+<li>회원정보를 정확하게 유지하여야 합니다.</li>
+
+<li>본인의 계정을 안전하게 관리하여야 합니다.</li>
+
+<li>타인의 개인정보를 무단으로 이용하여서는 안 됩니다.</li>
+
+<li>등록하는 상품 정보는 사실에 근거하여 작성하여야 합니다.</li>
+
+<li>낙찰 또는 거래 합의 후 성실하게 거래를 이행하여야 합니다.</li>
+
+<li>운영자의 정당한 요청이 있는 경우 성실히 협조하여야 합니다.</li>
+
+</ul>
+
+<p>
+
+회원은 자신의 아이디(ID)와 비밀번호를 직접 관리하여야 하며,
+이를 타인에게 판매, 양도, 대여 또는 공유하여서는 안 됩니다.
+
+</p>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+회원의 관리 소홀로 발생한 계정 도용, 개인정보 유출 및 기타 손해에 대한 책임은 회원에게 있을 수 있습니다.
+
+</div>
+
+</section>
+
+<section id="section6">
+
+<h3>
+
+제6조 (서비스 이용)
+
+</h3>
+
+<p>
+
+운영자는 회원에게 다음과 같은 서비스를 제공합니다.
+
+</p>
+
+<ul>
+
+<li>회원가입 및 로그인</li>
+
+<li>휴대전화 SMS 인증</li>
+
+<li>상품 등록 및 수정</li>
+
+<li>경매 참여 및 입찰</li>
+
+<li>즉시구매</li>
+
+<li>카테고리 검색</li>
+
+<li>회원 간 채팅</li>
+
+<li>거래완료 처리</li>
+
+<li>리뷰 작성</li>
+
+<li>신고 기능</li>
+
+<li>알림 서비스</li>
+
+<li>마이페이지 서비스</li>
+
+</ul>
+
+<p>
+
+서비스는 연중무휴 제공을 원칙으로 합니다.
+
+다만 시스템 점검, 유지보수, 장애 또는 불가피한 사유가 있는 경우 서비스의 전부 또는 일부가 일시적으로 제한될 수 있습니다.
+
+</p>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+운영자는 서비스 품질 향상 및 안정적인 운영을 위하여 기능을 추가, 변경 또는 종료할 수 있습니다.
+
+</div>
+
+</section>
+
+<section id="section7">
+
+<h3>
+
+제7조 (경매 및 거래)
+
+</h3>
+
+<p>
+
+판매자는 실제 거래 가능한 상품만 등록하여야 하며,
+상품 정보는 사실에 근거하여 작성하여야 합니다.
+
+</p>
+
+<p>
+
+입찰자는 신중하게 입찰하여야 하며,
+최고 입찰자로 선정된 이후에는 정당한 사유 없이 거래를 거부하거나 회피하여서는 안 됩니다.
+
+</p>
+
+<ul>
+
+<li>허위 상품 등록 금지</li>
+
+<li>허위 가격 기재 금지</li>
+
+<li>상품과 무관한 사진 등록 금지</li>
+
+<li>낙찰 후 성실한 거래 이행</li>
+
+<li>거래 완료 후 리뷰 작성 가능</li>
+
+<li>판매자와 구매자는 거래 내용에 대해 상호 협의할 수 있습니다.</li>
+
+</ul>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+중고경매는 거래를 중개하는 플랫폼이며,
+개별 거래의 당사자는 판매자와 구매자입니다.
+
+운영자는 관계 법령에서 정한 경우를 제외하고 개별 거래의 계약 당사자가 아닙니다.
+
+</div>
+
+</section>
+
+<section id="section8">
+
+<h3>
+
+제8조 (금지행위)
+
+</h3>
+
+<p>
+
+회원은 다음 각 호의 행위를 하여서는 안 됩니다.
+
+</p>
+
+<ul>
+
+<li>허위 상품 등록</li>
+
+<li>허위 입찰</li>
+
+<li>셀프 입찰(자전거래)</li>
+
+<li>가격 조작</li>
+
+<li>다중 계정 생성 또는 이용</li>
+
+<li>계정 판매, 양도 또는 대여</li>
+
+<li>제재 회피 목적의 재가입</li>
+
+<li>반복적인 거래 불이행</li>
+
+<li>허위 신고</li>
+
+<li>욕설, 협박, 비방, 성희롱</li>
+
+<li>광고 또는 스팸 행위</li>
+
+<li>사기, 위조품, 도난품 등 불법 거래</li>
+
+<li>서비스 운영을 방해하는 모든 행위</li>
+
+</ul>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+운영자는 신고 내용, 거래기록, 입찰기록, 채팅기록(신고 접수 시 필요한 범위), 서비스 이용기록 등을 종합적으로 검토하여 운영정책에 따라 필요한 조치를 할 수 있습니다.
+
+</div>
+
+</section>
+
+<section id="section9">
+
+<h3>
+
+제9조 (운영자의 제재조치)
+
+</h3>
+
+<p>
+
+운영자는 회원의 위반 행위의 내용, 반복 여부, 고의성 및 서비스 운영에 미치는 영향을 종합적으로 고려하여 다음과 같은 조치를 할 수 있습니다.
+
+</p>
+
+<ul>
+
+<li>경고</li>
+
+<li>상품 삭제</li>
+
+<li>상품 등록 제한</li>
+
+<li>입찰 기능 제한</li>
+
+<li>채팅 기능 제한</li>
+
+<li>일정 기간 서비스 이용 제한(일시정지)</li>
+
+<li>회원 계정 영구 이용 정지</li>
+
+<li>경매 취소</li>
+
+<li>입찰 무효 처리</li>
+
+</ul>
+
+<p>
+
+운영자는 회원 보호와 공정한 거래 환경 조성을 위하여 필요한 경우 사실관계를 확인하고 회원에게 소명을 요청할 수 있습니다.
+
+</p>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+모든 제재는 위반 행위의 정도와 구체적인 사실관계를 종합적으로 검토하여 합리적인 기준에 따라 적용됩니다.
+
+</div>
+
+</section>
+<section id="section10">
+
+<h3>
+
+제10조 (회원탈퇴)
+
+</h3>
+
+<p>
+
+회원은 언제든지 서비스 내 회원탈퇴 기능을 통하여 탈퇴를 신청할 수 있습니다.
+
+운영자는 관계 법령 또는 서비스 운영을 위하여 보관이 필요한 정보를 제외하고 회원의 개인정보를 개인정보처리방침에 따라 처리합니다.
+
+</p>
+
+<ul>
+
+<li>회원탈퇴 후 기존 계정으로 로그인할 수 없습니다.</li>
+
+<li>회원탈퇴 후 동일한 휴대전화번호는 운영정책에 따라 일정 기간 재가입이 제한될 수 있습니다.</li>
+
+<li>관련 법령에 따라 보관이 필요한 정보는 해당 기간 동안 보관될 수 있습니다.</li>
+
+<li>회원탈퇴 이후에도 완료된 거래 및 법령상 보관 의무가 있는 정보는 삭제되지 않을 수 있습니다.</li>
+
+</ul>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+현재 서비스는 회원탈퇴 후 동일한 휴대전화번호를 이용한 재가입을 <strong>30일간 제한</strong>하고 있습니다.
+
+</div>
+
+</section>
+
+<section id="section11">
+
+<h3>
+
+제11조 (면책사항)
+
+</h3>
+
+<p>
+
+운영자는 안정적인 서비스 제공을 위하여 최선을 다합니다.
+
+다만 다음 각 호의 사유에 대해서는 관계 법령에서 정한 범위를 제외하고 책임을 부담하지 않습니다.
+
+</p>
+
+<ul>
+
+<li>회원 간 거래에서 발생하는 분쟁</li>
+
+<li>회원이 등록한 상품 정보의 정확성</li>
+
+<li>회원의 귀책사유로 발생한 손해</li>
+
+<li>천재지변, 전쟁, 정전, 통신장애 등 불가항력으로 인한 서비스 중단</li>
+
+<li>회원의 약관 또는 운영정책 위반으로 발생한 손해</li>
+
+<li>회원 상호 간 직접 거래에서 발생한 계약상 분쟁</li>
+
+</ul>
+
+<p>
+
+중고경매는 거래 플랫폼을 제공하는 사업자로서 판매자와 구매자 간 거래의 당사자가 아닙니다.
+
+상품의 품질, 배송, 환불, 거래 이행 등에 관한 책임은 관계 법령에서 달리 정한 경우를 제외하고 거래 당사자에게 있습니다.
+
+</p>
+
+<div class="notice">
+
+<strong>안내</strong><br>
+
+운영자는 회원 간 분쟁 해결을 위하여 필요한 범위에서 신고 접수 및 사실 확인을 지원할 수 있으나, 개별 거래의 당사자를 대신하여 법적 책임을 부담하지 않습니다.
+
+</div>
+
+</section>
+
+<section id="section12">
+
+<h3>
+
+제12조 (문의 및 시행일)
+
+</h3>
+
+<p>
+
+서비스 이용 중 문의사항이나 불편사항은 아래 연락처를 이용하여 문의하여 주시기 바랍니다.
+
+</p>
+
+<ul>
+
+<li><strong>상호 :</strong> 이오에이씨</li>
+
+<li><strong>서비스 :</strong> 중고경매 - 전국 중고 물품 경매</li>
+
+<li><strong>문의 이메일 :</strong> djtjsrb@naver.com</li>
+
+</ul>
+
+<p>
+
+운영자는 회원이 안전하고 신뢰할 수 있는 환경에서 서비스를 이용할 수 있도록 지속적으로 서비스를 개선하고 관련 정책을 보완합니다.
+
+</p>
+
+</section>
+
+</div>
+
+<footer>
+
+<div class="footer-inner">
+
+<h3>
+
+중고경매
+
+</h3>
+
+<p>
+
+전국 중고 물품 경매
+
+</p>
+
+<p>
+
+상호 : 이오에이씨
+
+</p>
+
+<p>
+
+서비스 : 중고경매
+
+</p>
+
+<p>
+
+문의 이메일 : djtjsrb@naver.com
+
+</p>
+
+<p>
+
+최종 업데이트 : 2026.07.08
+
+</p>
+
+<p>
+
+Version 1.0.0
+
+</p>
+
+<hr>
+
+<p>
+
+<strong>부칙</strong>
+
+</p>
+
+<p>
+
+본 이용약관은 2026년 7월 8일부터 시행합니다.
+
+</p>
+
+<p>
+
+© 2026 EOAC All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<a href="#" class="top-btn">
+
+↑
+
+</a>
+
+</body>
+
+</html>
